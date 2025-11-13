@@ -1,0 +1,82 @@
+% Preamble for thesis
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{setspace}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{siunitx}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{csquotes}
+\usepackage{hyperref}
+\usepackage[nameinlink,noabbrev]{cleveref}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+
+% Glossaries and acronyms
+\usepackage[acronym]{glossaries}
+\makeglossaries
+
+% Bibliography: APA7 style via biblatex
+\usepackage[style=apa,backend=biber,doi=true,url=true,isbn=false]{biblatex}
+\DeclareLanguageMapping{american}{american-apa}
+\addbibresource{references.bib}
+
+% Metadata and hyperlink setup
+\hypersetup{
+  pdftitle={Thesis Title Placeholder},
+  pdfauthor={Author Name Placeholder},
+  pdfsubject={Thesis},
+  pdfkeywords={depression risk, PHQ-9, Big Five, BFI-2-XS, Messenger, machine learning},
+  colorlinks=true,
+  linkcolor=blue,
+  citecolor=blue,
+  urlcolor=blue,
+  pdfborder={0 0 0},
+  pdfstartview=FitH,
+  bookmarksopen=true
+}
+
+% Page style
+\setstretch{1.5}
+\setlength{\parskip}{0.5em}
+\setlength{\parindent}{0pt}
+
+% Acronyms list entries
+\newacronym{phq9}{PHQ-9}{Patient Health Questionnaire-9}
+\newacronym{phq8}{PHQ-8}{Patient Health Questionnaire-8}
+\newacronym{bfi2xs}{BFI-2-XS}{Big Five Inventory-2 Extra-Short Form}
+\newacronym{irb}{IRB}{Institutional Review Board}
+\newacronym{auc}{AUC}{Area Under the ROC Curve}
+\newacronym{prauc}{PR-AUC}{Area Under the Precision-Recall Curve}
+\newacronym{fone}{F1}{F1 score}
+\newacronym{ece}{ECE}{Expected Calibration Error}
+
+% Figure alt text helper macro for accessibility
+\newcommand{\alt}[1]{\par\textit{Alt text:} #1\par}
+
+% Front matter numbering in roman
+\newcommand{\frontmatterformat}{% 
+  \pagenumbering{roman}%
+}
+% Body matter numbering in arabic
+\newcommand{\mainmatterformat}{%
+  \clearpage
+  \pagenumbering{arabic}%
+}
+
+% Consistent terminology macros
+\newcommand{\depressionrisk}{depression risk}
+
+% Caption setup
+\usepackage[font=small,labelfont=bf]{caption}
+
+% Table of contents depth
+\setcounter{tocdepth}{2}
+\setcounter{secnumdepth}{3}
+

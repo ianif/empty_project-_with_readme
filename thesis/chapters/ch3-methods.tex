@@ -1,0 +1,16 @@
+\chapter{Methods}
+\section{Data Collection and Ethics}
+Participants provided informed consent under \gls{irb} approval (ID: IRB-XXXX). Messenger data were collected via an export tool, de-identified, and stored on encrypted drives. Access was restricted to authorized personnel, and data were retained per policy with a destruction timeline.
+
+\section{Instruments}
+Depression labels were derived from \gls{phq9} or \gls{phq8} thresholds \parencite{kroenke2001phq9,kroenke2009phq8}. Personality traits were measured using the \gls{bfi2xs} \parencite{soto2017bfi2}.
+
+\section{Modeling}
+We tokenize text, extract features, and train classifiers. We report \gls{auc}, \gls{prauc}, and \gls{fone} and assess calibration via \gls{ece}. Equations can be referenced, e.g., \cref{eq:logit}.
+\begin{equation}
+    \label{eq:logit}
+    \text{logit}(p) = \log\left(\frac{p}{1-p}\right)
+\end{equation}
+
+\section{Evaluation}
+We use stratified cross-validation, ensure no participant leakage, and follow placement rules for figures and tables.

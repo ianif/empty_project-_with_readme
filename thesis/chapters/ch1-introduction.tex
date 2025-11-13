@@ -1,0 +1,30 @@
+\chapter{Introduction}
+Mental health challenges such as depression affect millions worldwide. Smartphone and social media data offer opportunities to complement traditional assessments like the \gls{phq9} \parencite{kroenke2001phq9}. Personality traits, often summarized under the Big Five and measured with the \gls{bfi2xs} \parencite{soto2017bfi2}, may moderate behavioral signals.
+
+Our study focuses on ethically collected Messenger conversations with informed consent and \gls{irb} approval. We define \depressionrisk{} as the likelihood that an individual meets a threshold on the \gls{phq9}/\gls{phq8}. We outline contributions, datasets, and methods, and we adopt consistent terminology and US English.
+
+We provide a running example of a receiver operating characteristic (ROC) curve in \cref{fig:roc} and a sample table in \cref{tab:example}.
+
+% Sample figure (TikZ/PGFPlots vector)
+\begin{figure}[t]
+  \centering
+  \input{../figures/roc_curve.tikz}
+  \caption{Example ROC curve for a binary classifier.}
+  \label{fig:roc}
+  \alt{A line chart showing true positive rate versus false positive rate with a curve above the diagonal baseline.}
+\end{figure}
+
+% Sample table
+\begin{table}[t]
+  \centering
+  \caption{Example performance metrics. Source: created by the author.}
+  \label{tab:example}
+  \begin{tabular}{lccc}
+    \toprule
+    Model & AUC & PR-AUC & F1 \\
+    \midrule
+    Baseline & 0.72 & 0.41 & 0.62 \\
+    Proposed & 0.81 & 0.55 & 0.69 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

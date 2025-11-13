@@ -1,0 +1,44 @@
+% Main thesis file
+\documentclass[12pt,a4paper]{report}
+\usepackage[american]{babel}
+\input{preamble}
+
+\begin{document}
+
+% Title page and front matter
+\frontmatterformat
+\input{frontmatter/titlepage}
+\cleardoublepage
+\input{frontmatter/abstract}
+\cleardoublepage
+\input{frontmatter/acknowledgments}
+\cleardoublepage
+\tableofcontents
+\cleardoublepage
+\listoffigures
+\cleardoublepage
+\listoftables
+\cleardoublepage
+\input{frontmatter/acronyms}
+
+% Main matter
+\mainmatterformat
+\input{chapters/ch1-introduction}
+\input{chapters/ch2-related-work}
+\input{chapters/ch3-methods}
+\input{chapters/ch4-results}
+\input{chapters/ch5-discussion}
+\input{chapters/ch6-conclusion}
+
+% Appendices
+\appendix
+\input{appendices/appA-phq}
+\input{appendices/appB-bfi2xs}
+\input{appendices/appC-consent}
+\input{appendices/appD-availability}
+
+% References
+\cleardoublepage
+\printbibliography
+
+\end{document}
